@@ -1,0 +1,60 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Digite um número: ");
+        int num1 = int.Parse(Console.ReadLine());
+
+        //   INCREMENTO E DECREMENTO ---
+        int inc = num1;
+        inc++;
+
+        int dec = num1;
+        dec--;
+
+        Console.WriteLine($"\nIncremento de {num1}: {inc}");
+        Console.WriteLine($"Decremento de {num1}: {dec}");
+
+        //   OPERADORES DE COMPARAÇÃO 
+        Console.WriteLine("\n--- Testes de Comparação ---");
+
+       
+        if (num1 == 10)
+        {
+            Console.WriteLine($"- O número {num1} é IGUAL a 10.");
+        }
+
+      
+        if (num1 != 10)
+        {
+            Console.WriteLine($"- O número {num1} é DIFERENTE de 10.");
+        }
+
+        // OPERADORES LÓGICOS 
+        Console.WriteLine("\n--- Testes Lógicos ---");
+
+       
+        if (num1 > 0 && num1 <= 100)
+        {
+            Console.WriteLine("- O número está entre 1 e 100 (&&)");
+        }
+
+        
+        if (num1 == 0 || num1 == 10)
+        {
+            Console.WriteLine("- O número é zero OU é dez (||)");
+        }
+
+        
+        if (!(num1 < 0))
+        {
+            Console.WriteLine("- O número NÃO é negativo (!)");
+        }
+
+        Console.WriteLine("\nPressione qualquer tecla para fechar...");
+        Console.ReadKey();
+    }
+}
+
